@@ -97,7 +97,7 @@ pytweening==1.2.0
 pytz==2025.2
 PyYAML==6.0.3
 reportlab==4.4.10
-requests==2.32.3
+requests==2.33.0
 rsa==4.9.1
 rubicon-objc==0.5.3
 six==1.17.0
